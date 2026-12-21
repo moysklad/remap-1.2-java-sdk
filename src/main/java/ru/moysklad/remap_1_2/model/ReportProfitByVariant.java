@@ -46,7 +46,7 @@ import java.util.StringJoiner;
   ReportProfitByVariant.JSON_PROPERTY_SELL_QUANTITY,
   ReportProfitByVariant.JSON_PROPERTY_SELL_SUM
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-18T05:51:48.710339925Z[GMT]", comments = "Generator version: 7.14.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-21T10:00:28.081459795Z[GMT]", comments = "Generator version: 7.14.0")
 public class ReportProfitByVariant {
 
   public static final String JSON_PROPERTY_ASSORTMENT = "assortment";

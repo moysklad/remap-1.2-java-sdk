@@ -37,7 +37,7 @@ import java.util.StringJoiner;
   PriceType.JSON_PROPERTY_NAME,
   PriceType.JSON_PROPERTY_EXTERNAL_CODE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-18T05:51:48.710339925Z[GMT]", comments = "Generator version: 7.14.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-21T10:00:28.081459795Z[GMT]", comments = "Generator version: 7.14.0")
 public class PriceType extends EntityWithMeta implements MetaEntity {
   public static PriceType createWithMeta(UUID id) {
     PriceType o = new PriceType();

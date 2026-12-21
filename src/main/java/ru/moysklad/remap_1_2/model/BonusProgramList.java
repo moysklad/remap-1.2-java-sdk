@@ -40,7 +40,7 @@ import java.util.StringJoiner;
   BonusProgramList.JSON_PROPERTY_META,
   BonusProgramList.JSON_PROPERTY_ROWS
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-18T05:51:48.710339925Z[GMT]", comments = "Generator version: 7.14.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-21T10:00:28.081459795Z[GMT]", comments = "Generator version: 7.14.0")
 public class BonusProgramList implements EntityList {
 
   public static final String JSON_PROPERTY_CONTEXT = "context";
